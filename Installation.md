@@ -25,7 +25,7 @@ Once installed, the page should look like this:
 After the plugin is installed, you'll need to change a few settings before it's ready to go. Click on the settings icon in Dalamud, or type `/kinkshell` into your chat window and choose "Open Config".
 
 ## Step 1: Log In
-Now's a great time to [Create a KinkShell Account](https://kinkshell.catboy.engineering) if you don't already have one. Once you do, enter your username and password into the configuration window:
+Now's a great time to [Create a KinkShell Account](https://kinkshell.catboy.engineering) if you don't already have one. Once you do, enter your username and password into the configuration window:  
 ![image](https://github.com/CatboyEngineering/KinkShellClient/assets/162860562/c1da094e-6419-46e1-99ee-8bc7902c0754)
 
 ## Step 2: Set up Intiface
