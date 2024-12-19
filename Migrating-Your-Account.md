@@ -19,4 +19,6 @@ The migration process looks very similar to the account creation process. You wi
 
 ![{3835AB2E-0114-4CEB-9D5A-DD5D3239E0FC}](https://github.com/user-attachments/assets/4a5eab43-3059-44d1-8b56-f5d22e382ebe)
 
-Add the code to your Lodestone Character Profile Bio, and save the changes.
+![{DC242F6C-CECC-4CAC-8170-C5875B144C59}](https://github.com/user-attachments/assets/494b538c-e461-444e-a8dd-4a3461476e7a)
+
+Add the code to your Lodestone Character Profile Bio, and save the changes. After this, return to KinkShell and click on "Verify" to confirm your character with the Lodestone. If all is successful, you will be fully migrated and brought to the KinkShell home screen.
