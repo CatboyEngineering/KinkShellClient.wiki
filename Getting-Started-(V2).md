@@ -48,3 +48,27 @@ KinkShell will then display a **randomly-generated code** called a Verification 
 > The code displayed above is provided as example.
 
 Once added, return to KinkShell and click "Verify" to check the token. If everything is successful, you have successfully logged in!
+
+# 🧸 Connecting Toys
+Part of what makes KinkShell so powerful is its ability to process adult toy commands via Bluetooth. If you would like to connect your own toys, this section is for you.
+
+> ⭐ If you don't want to connect any toys to KinkShell, you can skip this step. **You can still issue commands to other users' toys!**
+
+### Install Intiface
+KinkShell requires [Intiface Central](https://intiface.com/central/) to connect you to your toys. This third-party program uses Bluetooth to pair your devices to your computer. You will need to install Intiface, as well has have Bluetooth capability on your computer, in order for this to work.
+
+> 🛟 Intiface Central has a great [Getting Started guide](https://docs.intiface.com/docs/intiface-central/quickstart) if you encounter any issues. The KinkShell devs cannot offer support for Intiface, so we recommend checking their docs if needed.
+
+It is recommended to connect your toys to Intiface first, as a test, before proceeding.
+
+### Provide Intiface Details
+At the top of the Intiface window, you will see a big "play" button, as well as a server address. When using KinkShell, make sure the "play" button has been clicked. This means that Intiface is running and can send instructions to your devices.
+
+![image](https://github.com/CatboyEngineering/KinkShellClient/assets/162860562/0ea2bd6a-778a-49dc-b068-27fe05e37a1a)
+
+Inside the KinkShell menu, click on the Configuration button, and open the Intiface tab. Adjust the Address field, if necessary, to match what is displayed in Intiface Central. Click "Save and Close" to apply your changes.
+
+![{ABF26415-D32A-49A2-823E-E86E0D2B9906}](https://github.com/user-attachments/assets/1c752dcf-946c-4935-9a94-c8b24680ac5f)
+
+# ⚡ You're Done!
+You're ready to use KinkShell!
