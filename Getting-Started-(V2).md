@@ -42,6 +42,8 @@ In the KinkShell menu, choose "Get Started."
 
 KinkShell will then display a **randomly-generated code** called a Verification Token. Copy this code, and then head over to the [FFXIV Lodestone](https://na.finalfantasyxiv.com/lodestone/my/) in your web browser. You need to add this code to your Character Profile Bio, as shown below:
 
+![{3835AB2E-0114-4CEB-9D5A-DD5D3239E0FC}](https://github.com/user-attachments/assets/4a5eab43-3059-44d1-8b56-f5d22e382ebe)
+
 ![{DC242F6C-CECC-4CAC-8170-C5875B144C59}](https://github.com/user-attachments/assets/494b538c-e461-444e-a8dd-4a3461476e7a)
 > The code displayed above is provided as example.
 
