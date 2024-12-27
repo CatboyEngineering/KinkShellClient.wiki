@@ -16,7 +16,7 @@ If none of that makes sense to you, keep reading.
 Open the Dalamud plugin installer, and click on "Settings" at the bottom.
 ![image](https://github.com/CatboyEngineering/KinkShellClient/assets/162860562/77e5b652-af7a-4ac2-a2f8-0d8156aa9ca7)
 
-### Step 1: Open the Experimental tab
+## Step 2: Open the Experimental tab
 Scroll all the way to the bottom, and in the first available textbox, add the CatboyEngineering plugin repository link:
 ```
 https://raw.githubusercontent.com/CatboyEngineering/Plugins/main/repo.json
